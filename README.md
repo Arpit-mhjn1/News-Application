@@ -95,7 +95,7 @@ NewsApplication/
 
 ---
 
-## Team Members
+## 👥 Team Members
    - Devanshu Thakur
    - Arpit Mahajan
    - Dakshit Arora
