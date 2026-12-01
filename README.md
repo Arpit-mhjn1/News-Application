@@ -4,6 +4,12 @@ An Android application built in Java that fetches and displays the latest top he
 
 ---
 
+## 📸 Screenshot
+
+![News Application Screenshot](Screenshot.jpeg)
+
+---
+
 ## ✨ Features
 
 - **Top Headlines**: Fetches real-time news headlines dynamically via NewsAPI.
