@@ -95,6 +95,14 @@ NewsApplication/
 
 ---
 
+## Team Members
+   - Devanshu Thakur
+   - Arpit Mahajan
+   - Dakshit Arora
+   - Jashanpreet Singh
+
+---
+
 ## 📜 License
 
 This project is open source and available under the [MIT License](LICENSE).
