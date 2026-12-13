@@ -100,6 +100,7 @@ NewsApplication/
 ## 📸 Screenshots
 
 ![News Application Screenshot 1](Screenshot.jpeg)
+![News Application Screenshot 2](Picture1.png)
 
 ---
 
