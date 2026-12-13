@@ -4,12 +4,6 @@ An Android application built in Java that fetches and displays the latest top he
 
 ---
 
-## 📸 Screenshot
-
-![News Application Screenshot](Screenshot.jpeg)
-
----
-
 ## ✨ Features
 
 - **Top Headlines**: Fetches real-time news headlines dynamically via NewsAPI.
@@ -100,6 +94,12 @@ NewsApplication/
    - Arpit Mahajan
    - Dakshit Arora
    - Jashanpreet Singh
+
+---
+
+## 📸 Screenshots
+
+![News Application Screenshot 1](Screenshot.jpeg)
 
 ---
 
