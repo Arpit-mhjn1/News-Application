@@ -99,7 +99,6 @@ NewsApplication/
 
 ## 📸 Screenshots
 
-![News Application Screenshot 1](Screenshot.jpeg)
 ![News Application Screenshot 2](Picture1.png)
 ![News Application Screenshot 3](Picture2.png)
 ![News Application Screenshot 4](Picture3.png)
